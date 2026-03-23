@@ -1,0 +1,49 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: white;
+    
+}
+form{
+    display: flex;
+    flex-direction: row;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin: 50px 70px;
+    background-color: white;
+}
+.your{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    width: auto;
+    border-radius: 10px;
+    width: 600px;
+    height: auto;
+    margin: 10px 10px;
+}
+.you{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    width:auto;
+    border-radius: 10px;
+    width: 600px;
+    height: auto;
+    margin: 10px 10px;
+}
+input,select,label{
+    margin: 10px 0px;
+}
+.h{
+    color: green;
+    border-bottom: 2px solid green;
+}
+.button{
+    width: 100px;
+    height: 50px;
+    margin: 0px 400px;
+    background-color: white;
+    color: green;
+}

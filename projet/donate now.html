@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate Now</title>
+    <link rel="stylesheet" href="./donate.css">
+    <link rel="icon" type="image" href="https://99designs-blog.imgix.net/blog/wp-content/uploads/2020/09/attachment_114446467-e1612142789566.jpeg?auto=format&q=60&fit=max&w=930">
+</head>
+<body>
+    <form action="./index.html">
+        <div class="your">
+            <h2 class="h">Your Details:</h2>
+            <input type="text" placeholder="First Name" required>
+            <input type="text" placeholder="Last Name" required>
+            <input type="email"placeholder="E-mail" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <textarea rows="4" placeholder="Commanty" required ></textarea>
+            <h2 class="h">Your Donation:</h2>
+            <h4>Donaition Type</h4>
+            <input type="radio" name="donation" value="Once-of Gift" >Once-of Gift
+            <input type="radio" name="donation" value="Regular(Monthly) Gift" >Regular(Monthly) Gift
+        </div>
+        <div class="you">
+            <h4>Donation Amount</h4>
+            <input type="radio" name="mony" value="5$" >5$
+            <input type="radio" name="mony" value="50$" >50$
+            <input type="radio" name="mony" value="100$">100$
+            <h2 class="h">Credit Card</h2>
+            <label for="">Name on card</label>
+            <select>
+                <option value="">Select</option>
+                <option value="">Visa</option>
+                <option value="">Mastercard</option>
+                <option value="">Edahabia</option>
+            </select>
+            <label for="">Card Number</label>
+            <input type="text" name="Card Name" maxlength="16" required>
+            <label for="">Expiration Data</label>
+            <input type="month" name="expiry" required>
+            <label for="">CVV</label>
+            <input type="password" name="CVV" maxlength="3" required>
+            <button type="submit" class="button">Send</button>
+        </div>
+    </form>
+    
+</body>
+</html>
